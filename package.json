@@ -1,0 +1,48 @@
+{
+  "name": "dsh-plugin-kavel-studio",
+  "version": "1.0.0",
+  "description": "Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card. DeepSeek Harness plugin connecting dsh to Kavel's hosted Streamable HTTP MCP server with three workflow skills.",
+  "icon": "./icon.png",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "icon.png",
+    "locale",
+    "skills"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.5"
+  },
+  "scripts": {
+    "test": "node --test test/verify.test.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "kavel",
+    "mcp",
+    "ai-video",
+    "ai-image",
+    "streamable-http"
+  ],
+  "author": "Kavel",
+  "license": "MIT",
+  "homepage": "https://www.kavel.ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeByJJ/dsh-plugin-kavel-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CodeByJJ/dsh-plugin-kavel-studio/issues"
+  }
+}
