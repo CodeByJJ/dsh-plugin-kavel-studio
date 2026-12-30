@@ -1,0 +1,17 @@
+- insert:
+    - id: dsh-kavel-server
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: kavel
+        transport: streamable-http
+        url: https://www.kavel.ai/api/mcp
+        headers:
+          Authorization: 'Bearer ${credential:KAVEL_API_KEY}'
+        toolLoading: on-demand
+    - id: dsh-kavel-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: kavel
+        includeDefaultRoots: false
+        watch: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-plugin-kavel-studio/package.json')), 'skills')
